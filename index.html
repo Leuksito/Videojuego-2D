@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Última Guardia del Faro</title>
+<link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+<div id="game">
+  <div id="bg"></div><div id="fog"></div><div id="silhouette"></div>
+  <div id="hud">
+    <span>Cordura</span><div class="bar" id="sanity-bar"><i></i></div>
+    <span id="hud-day"></span><span class="lamps" id="hud-light" title="Horas de luz"></span>
+    <span class="spacer"></span><button class="small-btn" id="btn-inventory">Inventario (I)</button>
+  </div>
+  <div id="toast"></div>
+
+  <div class="screen on" id="menu">
+    <h1>La Última Guardia<br>del Faro</h1>
+    <p>Tres días. Una isla en la niebla. Alguien que no volvió.</p>
+    <button class="btn primary" id="btn-play" disabled>Jugar</button>
+    <p id="load-error"></p>
+    <button class="btn" id="btn-credits">Créditos</button>
+    <div class="volume">Volumen <input type="range" id="volume-menu" min="0" max="100" value="50" aria-label="Volumen"></div>
+  </div>
+
+  <div class="screen" id="scene">
+    <div id="dialogue-box"><div id="portrait"></div><div><div id="speaker"></div><div id="dialogue-text"></div></div></div>
+    <div id="options"></div>
+  </div>
+
+  <div class="screen" id="map">
+    <h2 id="map-title"></h2><p id="map-hint"></p>
+    <div class="places" id="places"></div>
+    <button class="btn" id="btn-rest">Terminar el día (descansar)</button>
+  </div>
+
+  <div class="screen" id="ending"></div>
+
+  <div class="overlay" id="pause"><h2>Pausa</h2>
+    <button class="btn primary" id="btn-resume">Continuar</button>
+    <div class="volume">Volumen <input type="range" id="volume-pause" min="0" max="100" value="50" aria-label="Volumen"></div>
+    <button class="btn" id="btn-mute">Silenciar música (M)</button>
+    <button class="btn" id="btn-quit">Volver al menú principal</button>
+  </div>
+  <div class="overlay" id="inventory"><h2>Inventario</h2><div id="inventory-list"></div><button class="btn" id="btn-inventory-close">Cerrar (I)</button></div>
+  <div class="overlay" id="credits"><h2>Créditos</h2>
+    <p>Manuel Blanco Fleury</p>
+    <button class="btn" id="btn-credits-close">Volver</button></div>
+  <div id="fade"></div>
+
+<script src="scripts/types/Item.js"></script>
+<script src="scripts/types/Place.js"></script>
+<script src="scripts/types/DialogueOption.js"></script>
+<script src="scripts/types/DialogueNode.js"></script>
+<script src="scripts/types/Ending.js"></script>
+<script src="scripts/types/Inventory.js"></script>
+<script src="scripts/types/Player.js"></script>
+<script src="scripts/controllers/DataController.js"></script>
+<script src="scripts/controllers/TimeController.js"></script>
+<script src="scripts/controllers/AudioController.js"></script>
+<script src="scripts/controllers/TypewriterController.js"></script>
+<script src="scripts/controllers/ScreenController.js"></script>
+<script src="scripts/controllers/HudController.js"></script>
+<script src="scripts/controllers/DialogueController.js"></script>
+<script src="scripts/controllers/MapController.js"></script>
+<script src="scripts/controllers/EndingController.js"></script>
+<script src="scripts/controllers/InputController.js"></script>
+<script src="scripts/app.js"></script>
+</body>
+</html>

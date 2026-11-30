@@ -1,0 +1,17 @@
+{
+  "startSanity": 8,
+  "startTrust": 2,
+  "maxSanity": 10,
+  "maxTrust": 10,
+  "maxClues": 6,
+  "maxDays": 3,
+  "lightPerDay": 3,
+  "cluesToWin": 4,
+  "trustForGoodEnding": 5,
+  "sanityForGoodEnding": 4,
+  "dayTitles": [
+    "Llegada",
+    "La niebla se espesa",
+    "Última noche"
+  ]
+}

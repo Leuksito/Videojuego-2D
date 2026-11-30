@@ -1,0 +1,17 @@
+[
+  {
+    "id": "lighthouse",
+    "icon": "🗼",
+    "name": "El Faro"
+  },
+  {
+    "id": "village",
+    "icon": "🏘️",
+    "name": "La Aldea"
+  },
+  {
+    "id": "cliff",
+    "icon": "🌊",
+    "name": "El Acantilado"
+  }
+]

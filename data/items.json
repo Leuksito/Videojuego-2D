@@ -1,0 +1,23 @@
+[
+  {
+    "id": "diary",
+    "name": "Diario del farero",
+    "description": "Escrito con letra apretada. Las últimas páginas hablan de “algo que respira bajo la lámpara”."
+  },
+  {
+    "id": "key",
+    "name": "Llave oxidada",
+    "description": "Pesa más de lo que parece. Lleva grabado un pequeño faro.",
+    "icon": "./resources/images/key.png"
+  },
+  {
+    "id": "oil",
+    "name": "Frasco de aceite",
+    "description": "Aceite de ballena, espeso y ámbar. Hará arder la lámpara una noche entera."
+  },
+  {
+    "id": "",
+    "name":"",
+    "description":""
+  }
+]

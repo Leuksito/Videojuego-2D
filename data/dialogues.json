@@ -1,0 +1,365 @@
+{
+  "dayEntries": {
+    "1": {
+      "lighthouse": "lighthouse1",
+      "village": "village1",
+      "cliff": "cliff1"
+    },
+    "2": {
+      "lighthouse": "lighthouse2",
+      "village": "village2",
+      "cliff": "cliff2"
+    },
+    "3": {
+      "lighthouse": "lighthouse3",
+      "village": "village3",
+      "cliff": "cliff3"
+    }
+  },
+  "dayTransition": {
+    "background": "night",
+    "speaker": "Narrador",
+    "portrait": "🌙",
+    "text": "Cae la noche y el viento cambia. Duermes mal. Al amanecer, la niebla ha avanzado un poco más hacia el faro.",
+    "options": [
+      {
+        "text": "Comenzar el día {day}",
+        "next": "@map"
+      }
+    ]
+  },
+  "nodes": {
+    "intro1": {
+      "background": "sea",
+      "speaker": "Narrador",
+      "portrait": "⛵",
+      "text": "El bote del correo te deja en el embarcadero sin despedirse. La niebla se come la costa a tus espaldas. Arriba, sobre el risco, el faro está apagado.",
+      "options": [
+        {
+          "text": "Subir hacia el faro",
+          "next": "intro2"
+        }
+      ]
+    },
+    "intro2": {
+      "background": "lighthouse",
+      "speaker": "Narrador",
+      "portrait": "🗼",
+      "text": "Eres el nuevo farero. Tu antecesor, Elías, desapareció hace nueve noches sin dejar rastro. Tienes tres días para averiguar qué pasó… y decidir a quién creer.",
+      "options": [
+        {
+          "text": "Empezar tu guardia",
+          "next": "@map"
+        }
+      ]
+    },
+    "lighthouse1": {
+      "background": "interior",
+      "speaker": "Narrador",
+      "portrait": "🕯️",
+      "text": "La sala de guardia huele a sal y a cera vieja. Sobre la mesa hay un diario abierto, una lámpara de aceite y la silla apartada, como si Elías acabara de levantarse.",
+      "options": [
+        {
+          "text": "Leer el diario de Elías",
+          "sanity": -1,
+          "clues": 1,
+          "item": "diary",
+          "log": "Leíste el diario de Elías.",
+          "next": "lighthouse1b"
+        },
+        {
+          "text": "Revisar los estantes de la lámpara",
+          "item": "oil",
+          "log": "Encontraste aceite para la lámpara.",
+          "next": "lighthouse1c"
+        },
+        {
+          "text": "Dormir un rato en el catre",
+          "sanity": 1
+        }
+      ]
+    },
+    "lighthouse1b": {
+      "background": "interior",
+      "speaker": "Diario",
+      "portrait": "📖",
+      "text": "“La niebla no llega del mar. Sale de la isla. Cada guardián que la alimenta con miedo la hace más fuerte. No confíes en quien no tenga miedo…”",
+      "options": [
+        {
+          "text": "Pasar a la última página",
+          "sanity": -1,
+          "clues": 1,
+          "log": "Leíste la última página del diario."
+        },
+        {
+          "text": "Cerrarlo. Ya has visto bastante"
+        }
+      ]
+    },
+    "lighthouse1c": {
+      "background": "interior",
+      "speaker": "Narrador",
+      "portrait": "🕯️",
+      "text": "Detrás de un fardo de trapos hay un frasco sellado. Alguien lo escondió con cuidado.",
+      "options": [
+        {
+          "text": "Guardarlo y seguir"
+        }
+      ]
+    },
+    "village1": {
+      "background": "village",
+      "speaker": "Marta, la anciana",
+      "portrait": "👵",
+      "text": "—Así que tú eres el farero. Elías también venía con buena cara. Hoy tengo las redes rotas y la espalda peor… ¿has venido a mirar o a ayudar?",
+      "options": [
+        {
+          "text": "Ayudarla con las redes (cuesta una hora)",
+          "trust": 2,
+          "hours": 1,
+          "log": "Ayudaste a Marta con las redes.",
+          "next": "village1b"
+        },
+        {
+          "text": "Preguntarle directamente por Elías",
+          "trust": -1,
+          "clues": 1,
+          "log": "Interrogaste a Marta sin rodeos."
+        },
+        {
+          "text": "Enseñarle el diario",
+          "requires": "diary",
+          "trust": 1,
+          "clues": 1,
+          "log": "Le mostraste el diario a Marta.",
+          "next": "village1c"
+        }
+      ]
+    },
+    "village1b": {
+      "background": "village",
+      "speaker": "Marta, la anciana",
+      "portrait": "👵",
+      "text": "—Pocos se paran a remendar. Vuelve cuando quieras… y mira bajo la luz que no se ve.",
+      "options": [
+        {
+          "text": "Despedirte"
+        }
+      ]
+    },
+    "village1c": {
+      "background": "village",
+      "speaker": "Marta, la anciana",
+      "portrait": "👵",
+      "text": "—Esa letra es la suya. Él sabía lo de la niebla, hijo. Pero aquí nadie lo dice en voz alta.",
+      "options": [
+        {
+          "text": "Guardar el diario"
+        }
+      ]
+    },
+    "cliff1": {
+      "background": "cliff",
+      "speaker": "Tomás, el pescador",
+      "portrait": "🎣",
+      "text": "Un hombre pesca al borde del abismo, aunque no se ve ni el agua. —Elías venía aquí cada noche. Hablaba con la niebla. A veces ella contestaba.",
+      "options": [
+        {
+          "text": "Escuchar sus historias",
+          "trust": 1,
+          "sanity": -1,
+          "clues": 1,
+          "log": "Escuchaste los relatos de Tomás."
+        },
+        {
+          "text": "Examinar las rocas del borde",
+          "sanity": -1,
+          "item": "key",
+          "log": "Hallaste una llave entre las rocas.",
+          "next": "cliff1b"
+        },
+        {
+          "text": "Marcharte, esto no te gusta"
+        }
+      ]
+    },
+    "cliff1b": {
+      "background": "cliff",
+      "speaker": "Narrador",
+      "portrait": "🌊",
+      "text": "Entre dos rocas, encajada como un diente, hay una llave oxidada. Abajo, algo parece susurrar tu nombre.",
+      "options": [
+        {
+          "text": "Cogerla y retroceder"
+        }
+      ]
+    },
+    "lighthouse2": {
+      "background": "interior",
+      "speaker": "Narrador",
+      "portrait": "🕯️",
+      "text": "Bajo la mesa hay una trampilla cerrada. Del otro lado llega un sonido lento, como de respiración.",
+      "options": [
+        {
+          "text": "Abrir la trampilla con la llave",
+          "requires": "key",
+          "next": "lighthouse2b"
+        },
+        {
+          "text": "Rellenar la lámpara con el aceite",
+          "requires": "oil",
+          "trust": 1,
+          "sanity": 1,
+          "log": "Reavivaste la lámpara del faro."
+        },
+        {
+          "text": "Escuchar junto a la trampilla",
+          "sanity": -1,
+          "clues": 1
+        }
+      ]
+    },
+    "lighthouse2b": {
+      "background": "cave",
+      "speaker": "Narrador",
+      "portrait": "🕳️",
+      "text": "La escalera baja a una cripta. En la pared, nombres de fareros tallados: nueve. El último es “Elías”, aún húmedo. Y hay un hueco para uno más.",
+      "options": [
+        {
+          "text": "Bajar y examinar los nombres",
+          "sanity": -2,
+          "clues": 1,
+          "log": "Descubriste la cripta de los fareros."
+        },
+        {
+          "text": "Cerrar la trampilla y retroceder",
+          "sanity": 1
+        }
+      ]
+    },
+    "village2": {
+      "background": "village",
+      "speaker": "Iñaki, el tabernero",
+      "portrait": "🍺",
+      "text": "La taberna está llena de silencios. Iñaki seca un vaso que ya está seco. —¿Qué te pongo, farero?",
+      "options": [
+        {
+          "text": "Invitar una ronda a los presentes",
+          "trust": 1,
+          "log": "Invitaste a los isleños en la taberna."
+        },
+        {
+          "text": "Preguntar qué es esa niebla",
+          "sanity": -1,
+          "clues": 1,
+          "log": "Iñaki te habló del pacto de la isla."
+        },
+        {
+          "text": "Mostrar la llave con el faro grabado",
+          "requires": "key",
+          "trust": -1,
+          "clues": 1,
+          "log": "Enseñaste la llave en la taberna."
+        }
+      ]
+    },
+    "cliff2": {
+      "background": "cave",
+      "speaker": "Narrador",
+      "portrait": "🕳️",
+      "text": "Una cueva se abre en la pared del acantilado. Dentro, la niebla brilla, tibia, como un animal dormido.",
+      "options": [
+        {
+          "text": "Entrar y escuchar a la niebla",
+          "sanity": -2,
+          "clues": 1,
+          "log": "Escuchaste la voz de la niebla."
+        },
+        {
+          "text": "Dejar una ofrenda de aceite",
+          "requires": "oil",
+          "trust": 1,
+          "log": "Dejaste una ofrenda a la niebla."
+        },
+        {
+          "text": "No tentar a la suerte"
+        }
+      ]
+    },
+    "lighthouse3": {
+      "background": "night",
+      "speaker": "Narrador",
+      "portrait": "🗼",
+      "text": "Cae la última tarde. Si la lámpara no arde esta noche, la niebla se tragará la isla. Todo lo que sabes se juega ahora.",
+      "options": [
+        {
+          "text": "Encender el faro con el aceite",
+          "requires": "oil",
+          "clues": 1,
+          "sanity": -1,
+          "log": "Encendiste el faro en plena niebla."
+        },
+        {
+          "text": "Releer el diario buscando un cierre",
+          "requires": "diary",
+          "sanity": -1,
+          "clues": 1,
+          "log": "Releíste el diario buscando el final."
+        },
+        {
+          "text": "Vigilar en silencio",
+          "sanity": 1
+        }
+      ]
+    },
+    "village3": {
+      "background": "village",
+      "speaker": "Los isleños",
+      "portrait": "🧑‍🤝‍🧑",
+      "text": "Marta, Tomás e Iñaki esperan en la plaza. Saben que algo se acerca. Esperan que digas algo.",
+      "options": [
+        {
+          "text": "Contarles toda la verdad",
+          "trust": 2,
+          "sanity": -1,
+          "log": "Les contaste toda la verdad."
+        },
+        {
+          "text": "Guardarte lo que sabes",
+          "sanity": 1,
+          "trust": -1,
+          "log": "Te callaste ante la aldea."
+        },
+        {
+          "text": "Exigir respuestas a gritos",
+          "trust": -2,
+          "clues": 1,
+          "log": "Exigiste respuestas a los isleños."
+        }
+      ]
+    },
+    "cliff3": {
+      "background": "cliff",
+      "speaker": "Narrador",
+      "portrait": "🌊",
+      "text": "En el borde del abismo la niebla toma forma. Tiene tu altura, tu postura… y un farol apagado en la mano.",
+      "options": [
+        {
+          "text": "Mirarla de frente",
+          "sanity": -2,
+          "clues": 1,
+          "log": "Miraste a la niebla de frente."
+        },
+        {
+          "text": "Ofrecerle tu miedo, no tu nombre",
+          "trust": 1,
+          "sanity": -1,
+          "log": "Ofreciste tu miedo a la niebla."
+        },
+        {
+          "text": "Darle la espalda y marchar"
+        }
+      ]
+    }
+  }
+}

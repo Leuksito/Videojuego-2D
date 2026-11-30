@@ -1,0 +1,20 @@
+{
+  "gradients": {
+    "sea": "linear-gradient(#0a141b,#1b3a47 62%,#0d2029 62%,#07121a)",
+    "lighthouse": "linear-gradient(#10222c,#3a5560 60%,#1a2c34 60%,#0a1419)",
+    "interior": "linear-gradient(#1a1208,#3b2a14 55%,#1f160c 55%,#120c06)",
+    "village": "linear-gradient(#18262e,#44585e 58%,#2a2f26 58%,#13160f)",
+    "cliff": "linear-gradient(#0f1d27,#566a72 55%,#223038 55%,#080f14)",
+    "cave": "linear-gradient(#050809,#142028 60%,#04080a)",
+    "night": "linear-gradient(#06090d,#13222c 60%,#070d11)"
+  },
+  "silhouettes": {
+    "sea": "⛵",
+    "lighthouse": "🗼",
+    "interior": "🕯️",
+    "village": "🏚️",
+    "cliff": "🌊",
+    "cave": "🕳️",
+    "night": "🌫️"
+  }
+}

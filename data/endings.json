@@ -1,0 +1,34 @@
+[
+  {
+    "key": "good",
+    "title": "El faro sigue encendido",
+    "status": "Victoria",
+    "background": "lighthouse",
+    "sound": "win",
+    "epilogue": "Con la aldea a tu lado, la lámpara arde hasta el amanecer. La niebla retrocede y, en el último nombre de la cripta, la tinta se seca: Elías vuelve por el sendero, cansado pero vivo. El ciclo se ha roto."
+  },
+  {
+    "key": "neutral",
+    "title": "Guardián eterno",
+    "status": "Victoria parcial",
+    "background": "night",
+    "sound": "win",
+    "epilogue": "Resuelves el misterio tú solo. La niebla se aparta, pero nadie sube a ayudarte. Aprendes que cada guardián es el último y que el faro ya no te dejará marchar. Tu nombre se talla bajo el de Elías."
+  },
+  {
+    "key": "badClues",
+    "title": "La niebla gana",
+    "status": "Derrota",
+    "background": "night",
+    "sound": "lose",
+    "epilogue": "No supiste lo bastante. Al caer la noche la lámpara se apaga y la niebla sube por la escalera. Por la mañana, el bote del correo encuentra el faro vacío. Pronto llegará otro farero."
+  },
+  {
+    "key": "badSanity",
+    "title": "La niebla gana",
+    "status": "Derrota inmediata: cordura agotada",
+    "background": "night",
+    "sound": "lose",
+    "epilogue": "Escuchaste demasiado. Las voces dejaron de ser ajenas y tus pasos, sin que lo decidieras, te llevaron al borde. La niebla te recibió como a un viejo conocido."
+  }
+]
