@@ -17,7 +17,7 @@
     }
   },
   "dayTransition": {
-    "background": "night",
+    "background": "duermes-mal",
     "speaker": "Narrador",
     "portrait": "🌙",
     "text": "Cae la noche y el viento cambia. Duermes mal. Al amanecer, la niebla ha avanzado un poco más hacia el faro.",
@@ -97,7 +97,7 @@
       ]
     },
     "lighthouse1c": {
-      "background": "interior",
+      "background": "frasco-sellado",
       "speaker": "Narrador",
       "portrait": "🕯️",
       "text": "Detrás de un fardo de trapos hay un frasco sellado. Alguien lo escondió con cuidado.",
@@ -159,7 +159,7 @@
       ]
     },
     "cliff1": {
-      "background": "cliff",
+      "background": "pescador",
       "speaker": "Tomás, el pescador",
       "portrait": "🎣",
       "text": "Un hombre pesca al borde del abismo, aunque no se ve ni el agua. —Elías venía aquí cada noche. Hablaba con la niebla. A veces ella contestaba.",
@@ -184,7 +184,7 @@
       ]
     },
     "cliff1b": {
-      "background": "cliff",
+      "background": "llave-rocas",
       "speaker": "Narrador",
       "portrait": "🌊",
       "text": "Entre dos rocas, encajada como un diente, hay una llave oxidada. Abajo, algo parece susurrar tu nombre.",
@@ -195,7 +195,7 @@
       ]
     },
     "lighthouse2": {
-      "background": "interior",
+      "background": "trampilla",
       "speaker": "Narrador",
       "portrait": "🕯️",
       "text": "Bajo la mesa hay una trampilla cerrada. Del otro lado llega un sonido lento, como de respiración.",
