@@ -5,7 +5,6 @@ class ScreenController {
     this.current = 'menu';
     this.fading = false;
     this.background = document.getElementById('bg');
-    this.silhouette = document.getElementById('silhouette');
     this.fadeLayer = document.getElementById('fade');
     this.hudElement = document.getElementById('hud');
   }
@@ -18,9 +17,9 @@ class ScreenController {
   }
 
   setBackground(key) {
-    this.background.style.background = this.backgrounds.gradients[key] || this.backgrounds.gradients.sea;
-    this.silhouette.textContent = this.backgrounds.silhouettes[key] || '';
-  }
+  const path = this.backgrounds[key] || this.backgrounds.sea;
+  this.background.style.background = '#0d1820 center / cover no-repeat url("' + path + '")';
+}
 
   setOverlay(id, visible) { document.getElementById(id).classList.toggle('on', visible); }
 

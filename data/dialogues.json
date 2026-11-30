@@ -30,7 +30,7 @@
   },
   "nodes": {
     "intro1": {
-      "background": "sea",
+      "background": "intro",
       "speaker": "Narrador",
       "portrait": "⛵",
       "text": "El bote del correo te deja en el embarcadero sin despedirse. La niebla se come la costa a tus espaldas. Arriba, sobre el risco, el faro está apagado.",
@@ -54,7 +54,7 @@
       ]
     },
     "lighthouse1": {
-      "background": "interior",
+      "background": "sala-guardia",
       "speaker": "Narrador",
       "portrait": "🕯️",
       "text": "La sala de guardia huele a sal y a cera vieja. Sobre la mesa hay un diario abierto, una lámpara de aceite y la silla apartada, como si Elías acabara de levantarse.",
@@ -80,7 +80,7 @@
       ]
     },
     "lighthouse1b": {
-      "background": "interior",
+      "background": "leer-diario",
       "speaker": "Diario",
       "portrait": "📖",
       "text": "“La niebla no llega del mar. Sale de la isla. Cada guardián que la alimenta con miedo la hace más fuerte. No confíes en quien no tenga miedo…”",

@@ -2,7 +2,8 @@
   {
     "id": "diary",
     "name": "Diario del farero",
-    "description": "Escrito con letra apretada. Las últimas páginas hablan de “algo que respira bajo la lámpara”."
+    "description": "«Cuando la luna mire al mar, el ojo deberá permanecer cerrado».",
+    "icon": "./resources/images/diario-farero.png"
   },
   {
     "id": "key",
