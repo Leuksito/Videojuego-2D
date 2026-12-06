@@ -7,11 +7,13 @@
   "frasco-sellado": "./resources/images/frasco-sellado.png",
   "interior-faro": "./resources/images/background-interior-faro.png",
   "pescador": "./resources/images/pescador.png",
-  "duermes-mal": "./resources/images/duermes-mal.png",
+  "duermes-mal": "./resources/images/cama-niebla.png",
   "llave-rocas": "./resources/images/llave-rocas.png",
   "trampilla": "./resources/images/trampilla.png",
+  "escalera": "./resources/images/escalera.png",
+  "taberna": "./resources/images/taberna.png",
   "village": "./resources/images/background-aldea.png",
   "cliff": "./resources/images/background-cliff.png",
-  "cave": "./resources/images/background-cave.png",
+  "cave": "./resources/images/cueva.png",
   "night": "./resources/images/background-night.png"
 }

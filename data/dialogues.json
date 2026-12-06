@@ -83,7 +83,7 @@
       "background": "leer-diario",
       "speaker": "Diario",
       "portrait": "📖",
-      "text": "“La niebla no llega del mar. Sale de la isla. Cada guardián que la alimenta con miedo la hace más fuerte. No confíes en quien no tenga miedo…”",
+      "text": "“La niebla no llega del mar. Sale de la isla. Cada guardián que la alimenta con miedo la hace más fuerte. No confíes en quien no tenga miedo…” En el margen, Elías escribió “Cuando la luna mire al mar, el ojo deberá permanecer cerrado”.",
       "options": [
         {
           "text": "Pasar a la última página",
@@ -201,9 +201,9 @@
       "text": "Bajo la mesa hay una trampilla cerrada. Del otro lado llega un sonido lento, como de respiración.",
       "options": [
         {
-          "text": "Abrir la trampilla con la llave",
+          "text": "Introducir la llave en la trampilla",
           "requires": "key",
-          "next": "lighthouse2b"
+          "next": "hatchLock"
         },
         {
           "text": "Rellenar la lámpara con el aceite",
@@ -219,8 +219,35 @@
         }
       ]
     },
+    "hatchLock": {
+      "background": "trampilla",
+      "speaker": "Narrador",
+      "portrait": "🗝️",
+      "text": "La llave gira y deja al descubierto tres discos grabados. La trampilla sigue cerrada. Gira los discos para alinear los símbolos.",
+      "lock": {
+        "wheels": [
+          [
+            { "icon": "☀️", "label": "Sol" },
+            { "icon": "🌙", "label": "Luna" },
+            { "icon": "⭐", "label": "Estrella" }
+          ],
+          [
+            { "icon": "⛰️", "label": "Montaña" },
+            { "icon": "☁️", "label": "Nube" },
+            { "icon": "🌊", "label": "Mar" }
+          ],
+          [
+            { "icon": "👁️", "label": "Ojo abierto" },
+            { "icon": "⌣", "label": "Ojo cerrado", "className": "closed-eye" }
+          ]
+        ],
+        "solution": [1, 2, 1],
+        "next": "lighthouse2b",
+        "back": "lighthouse2"
+      }
+    },
     "lighthouse2b": {
-      "background": "cave",
+      "background": "escalera",
       "speaker": "Narrador",
       "portrait": "🕳️",
       "text": "La escalera baja a una cripta. En la pared, nombres de fareros tallados: nueve. El último es “Elías”, aún húmedo. Y hay un hueco para uno más.",
@@ -238,7 +265,7 @@
       ]
     },
     "village2": {
-      "background": "village",
+      "background": "taberna",
       "speaker": "Iñaki, el tabernero",
       "portrait": "🍺",
       "text": "La taberna está llena de silencios. Iñaki seca un vaso que ya está seco. —¿Qué te pongo, farero?",

@@ -5,7 +5,8 @@ class DialogueNode {
     this.speaker = data.speaker;
     this.portrait = data.portrait;
     this.text = data.text;
-    this.options = data.options.map(option => new DialogueOption(option));
+    this.options = (data.options ?? []).map(option => new DialogueOption(option));
+    this.lock = data.lock;
   }
 
   getAvailableOptions(inventory) {

@@ -33,6 +33,10 @@ class DialogueController {
   }
 
   showOptions(node) {
+    if (node.lock) {
+      this.showLock(node.lock);
+      return;
+    }
     this.currentOptions = node.getAvailableOptions(this.player.inventory);
     this.optionsContainer.innerHTML = '';
     this.currentOptions.forEach((option, index) => {
@@ -42,6 +46,59 @@ class DialogueController {
       button.addEventListener('click', () => this.choose(index));
       this.optionsContainer.appendChild(button);
     });
+  }
+
+  showLock(lock) {
+    const positions = lock.wheels.map(() => 0);
+    const panel = document.createElement('div');
+    panel.className = 'symbol-lock';
+    panel.innerHTML = `
+      <div class="symbol-lock-wheels" role="group" aria-label="Discos de la trampilla"></div>
+      <p class="symbol-lock-status" role="status"></p>
+      <div class="symbol-lock-actions">
+        <button type="button" class="btn symbol-lock-back">Volver</button>
+        <button type="button" class="btn primary symbol-lock-submit">Probar combinación</button>
+      </div>
+    `;
+    const wheels = panel.querySelector('.symbol-lock-wheels');
+    const status = panel.querySelector('.symbol-lock-status');
+    lock.wheels.forEach((symbols, index) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'option symbol-lock-wheel';
+      const icon = document.createElement('span');
+      icon.setAttribute('aria-hidden', 'true');
+      const label = document.createElement('span');
+      button.append(icon, label);
+      const showSymbol = () => {
+        const symbol = symbols[positions[index]];
+        icon.className = 'symbol-lock-icon' + (symbol.className ? ' ' + symbol.className : '');
+        icon.textContent = symbol.icon;
+        label.textContent = symbol.label;
+        button.setAttribute('aria-label', 'Girar disco ' + (index + 1) + '. Símbolo actual, ' + symbol.label);
+      };
+      button.addEventListener('click', () => {
+        positions[index] = (positions[index] + 1) % symbols.length;
+        status.textContent = '';
+        showSymbol();
+      });
+      showSymbol();
+      wheels.appendChild(button);
+    });
+    panel.querySelector('.symbol-lock-back').addEventListener('click', () => this.play(lock.back));
+    panel.querySelector('.symbol-lock-submit').addEventListener('click', () => {
+      if (positions.every((position, index) => position === lock.solution[index])) {
+        this.audio.playEffect('ok');
+        this.play(lock.next);
+      } else {
+        status.textContent = 'La trampilla sigue cerrada. Prueba otra combinación.';
+        this.audio.playEffect('bad');
+      }
+    });
+    this.optionsContainer.appendChild(panel);
+    if (!this.screens.isOverlayOpen('pause') && !this.screens.isOverlayOpen('inventory')) {
+      wheels.firstElementChild.focus();
+    }
   }
 
   /** Space/Enter/click: finish the text, or continue when there is a single option. */

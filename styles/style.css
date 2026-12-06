@@ -286,6 +286,78 @@ input[type=range] {
     align-self: flex-end
 }
 
+#scene:has(.symbol-lock) {
+    justify-content: safe flex-end;
+    overflow-y: auto
+}
+
+.symbol-lock {
+    padding: 12px;
+    border: 1px solid var(--line);
+    background: rgba(10, 20, 27, .93);
+    text-align: center
+}
+
+.symbol-lock-wheels {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px
+}
+
+.symbol-lock-wheel {
+    display: grid;
+    justify-items: center;
+    align-content: start;
+    gap: 4px;
+    padding: 8px 4px;
+    font-size: .85rem;
+    line-height: 1.2;
+    text-align: center
+}
+
+.symbol-lock-icon {
+    display: grid;
+    height: 36px;
+    place-items: center;
+    font-size: 30px
+}
+
+.symbol-lock-icon.closed-eye {
+    position: relative;
+    color: var(--lamp);
+    font-family: Georgia, serif
+}
+
+.symbol-lock-icon.closed-eye::after {
+    position: absolute;
+    top: 24px;
+    width: 2px;
+    height: 5px;
+    background: currentColor;
+    box-shadow: -5px -2px, 5px -2px;
+    content: ""
+}
+
+.symbol-lock-status {
+    min-height: 1.4em;
+    margin: 4px 0;
+    color: var(--lamp);
+    font-size: .85rem
+}
+
+.symbol-lock-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px
+}
+
+.symbol-lock-actions .btn {
+    min-width: 0;
+    padding: 5px 12px;
+    font-size: .85rem
+}
+
 #map {
     padding: 70px 16px 16px;
     align-items: center;
